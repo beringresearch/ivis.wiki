@@ -1,7 +1,9 @@
 When you are ready to introduce a package modifications that result in major API changes or addition of new functionality, please start by creating a GitHub issue entitled [API DESIGN REVIEW] with the following body:
 
 Date:
+
 Last revised:
+
 Author(s): (should include Github handle)
 
 
